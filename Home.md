@@ -32,7 +32,7 @@ Problems:
 1. Does it work the same way as it is under the sun?
 2. Can you identify the value change when encountering clouds? Is the difference noticeable?
 
-### Day 3 (03/09/24):
+### Day 3 (04/09/24):
 Tested out the readings for two LDRs.
 
 Circuit:
@@ -44,10 +44,18 @@ Observations:
 
 1. You can individually measure the LDR values but there should be a cover to prevent interference from each LDR to the other.
 
-### Day 4 (03/09/24):
+### Day 4 (05/09/24):
 Wrote the code to calculate the speed of a cloud by measuring the time difference between two adjacent LDR (Light Dependent Resistor) sensors and the distance between the LDRs. 
 
+### Day 5 (06/09/24):
 
+Tested out with three LDRs to get the direction of the cloud's movement. 
+
+![circuit (2)](https://github.com/user-attachments/assets/beadf915-3458-46bd-b593-61919ca7d663)
+
+Logic:
+
+If LDR1 value changes first by threshold and then the LDR2 changes it value by threshold then the direction should be East. Otherwise it went to South. 
 
 
 
