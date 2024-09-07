@@ -71,4 +71,5 @@ At 10.30 a.m.-:
 
 2. When the sun was covered with a cloud the value varied between 1004-1006. 
 
+<img width="117" alt="Screenshot 2024-09-07 at 10 36 18" src="https://github.com/user-attachments/assets/955aee44-5a51-4397-a626-c9c42ae9d84b">
 
