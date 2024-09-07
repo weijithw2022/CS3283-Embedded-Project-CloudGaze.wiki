@@ -55,7 +55,17 @@ Tested out with three LDRs to get the direction of the cloud's movement.
 
 Logic:
 
-If LDR1 value changes first by threshold and then the LDR2 changes it value by threshold then the direction should be East. Otherwise it went to South. 
+If the LDR1 value changes first by threshold and then LDR2 changes its value by threshold, then the direction should be East. Otherwise, it went South. 
 
+### Day 6 (07/09/24):
+
+Tested out the LDR values for 1 LDR. 
+
+Observations:
+
+At 10.30 a.m.-:
+
+1. The LDR serial value varied between 1007-1009 in direct sunlight.
+2. When the sun was covered with a cloud the value varied between 1004-1006. 
 
 
