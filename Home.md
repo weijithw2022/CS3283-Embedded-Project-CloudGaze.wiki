@@ -66,6 +66,9 @@ Observations:
 At 10.30 a.m.-:
 
 1. The LDR serial value varied between 1007-1009 in direct sunlight.
+
+<img width="308" alt="Screenshot 2024-09-07 at 10 38 46" src="https://github.com/user-attachments/assets/6c924ea8-43f9-472d-9460-0953fc39c1be">
+
 2. When the sun was covered with a cloud the value varied between 1004-1006. 
 
 
